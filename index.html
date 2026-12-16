@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ORKEN: центр профессионального обучения, Астана</title>
+<meta name="description" content="Обучение госзакупкам с нуля, практикум на goszakup.gov.kz, курсы повышения квалификации, трудовое право, кадры и бухгалтерия. Астана.">
+<meta name="theme-color" content="#034343">
+<link rel="icon" href="img/logo-avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F0E8; --bg-alt:#EAE4D8; --deep:#034343; --deep-2:#0B3533;
+  --ink:#16302E; --muted:#4F625F; --line:#D3CABA; --on-deep:#EEE9DF; --on-deep-muted:#B9C7C3;
+  --accent:#C9AC7C; --accent-edge:#8C6F3E; --on-accent:#0B2A28;
+  --r:14px; --max:1160px;
+  --f-head:'Jost',system-ui,sans-serif; --f-text:'Golos Text',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f-text)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--deep)}
+h1,h2,h3{font-family:var(--f-head);font-weight:500;line-height:1.12;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,46px)}
+h3{font-size:22px}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.sec{padding:96px 0}
+.sec.alt{background:var(--bg-alt)}
+.sec.dark{background:var(--deep);color:var(--on-deep)}
+.sec.dark a{color:var(--on-deep)}
+.eyebrow{font:500 13px/1 var(--f-text);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.dark .eyebrow,.hero .eyebrow{color:var(--on-deep-muted)}
+.lead{font-size:19px;color:var(--muted);max-width:640px;margin-top:18px}
+.dark .lead{color:var(--on-deep-muted)}
+.head{margin-bottom:48px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--accent);color:var(--on-accent)!important;font:600 16px/1 var(--f-text);text-decoration:none;box-shadow:inset 0 0 0 1px var(--accent-edge);transition:transform .2s,background .2s}
+.btn svg{width:20px;height:20px}
+.btn:hover{background:#D6BC8F;transform:translateY(-1px)}
+.btn:focus-visible,.chip:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--accent-edge);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ink)!important;box-shadow:inset 0 0 0 1px var(--line)}
+.dark .btn.ghost,.hero .btn.ghost{color:var(--on-deep)!important;box-shadow:inset 0 0 0 1px rgba(238,233,223,.35)}
+.btn.ghost:hover{background:rgba(201,172,124,.12)}
+
+/* шапка */
+.top{position:sticky;top:0;z-index:50;background:rgba(3,67,67,.96);backdrop-filter:blur(8px);color:var(--on-deep)}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--on-deep);text-decoration:none}
+.logo-mark{width:44px;height:29px;color:var(--accent)}
+.brand-txt{display:flex;flex-direction:column;line-height:1}
+.brand-txt b{font:500 22px/1 var(--f-head);letter-spacing:.16em}
+.brand-txt small{font-size:11px;color:var(--on-deep-muted);margin-top:5px}
+.nav{display:flex;gap:24px;margin-left:auto}
+.nav a{color:var(--on-deep);text-decoration:none;font-size:15px;opacity:.85}
+.nav a:hover,.nav a[aria-current=page]{opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--accent)}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+.menu{display:none;margin-left:auto}
+.menu summary{list-style:none;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(238,233,223,.3)}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary svg{width:22px;height:22px}
+.menu nav{position:absolute;left:0;right:0;top:72px;background:var(--deep);padding:8px 24px 24px;display:flex;flex-direction:column;border-top:1px solid rgba(238,233,223,.15)}
+.menu nav a{color:var(--on-deep);text-decoration:none;padding:14px 0;border-bottom:1px solid rgba(238,233,223,.12);font-size:17px}
+
+/* первый экран */
+.hero{background:var(--deep);color:var(--on-deep);padding:56px 0 88px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,66px);font-weight:400}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{color:var(--on-deep-muted)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:36px 0 0;padding:0;list-style:none;font-size:15px;color:var(--on-deep-muted)}
+.hero-facts li{display:flex;align-items:center;gap:8px}
+.hero-facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%;border-radius:22px}
+.hero-photo figcaption{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(11,53,51,.86);backdrop-filter:blur(6px);border-radius:12px;padding:12px 16px;font-size:14px;color:var(--on-deep)}
+.hero-photo .arch{position:absolute;right:-18px;top:-18px;width:120px;height:80px;color:var(--accent);opacity:.9}
+.hero.small{padding:64px 0 72px}
+.hero.small .wrap{grid-template-columns:1fr}
+
+/* приём */
+.pick{display:grid;grid-template-columns:320px 1fr;gap:40px;align-items:start}
+.chips{display:flex;flex-direction:column;gap:10px}
+.chip{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;padding:18px 20px;border-radius:var(--r);border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 17px/1.2 var(--f-text);cursor:pointer;transition:background .2s,border-color .2s}
+.chip::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-top:2px solid currentColor;transform:rotate(45deg);opacity:.35}
+.chip:hover{border-color:var(--deep)}
+.chip[aria-pressed=true]{background:var(--deep);color:var(--on-deep);border-color:var(--deep)}
+.chip[aria-pressed=true]::after{opacity:1;border-color:var(--accent)}
+.pick-card{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:36px;min-height:100%}
+.pick-card h3{font-size:30px}
+.pick-card p.p{color:var(--muted);margin-top:10px}
+.pick-card ul{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.pick-card li{display:flex;gap:12px}
+.pick-card li::before{content:"";flex:none;width:18px;height:18px;margin-top:4px;border-radius:50%;background:radial-gradient(circle,var(--deep) 3px,transparent 4px),var(--bg-alt);box-shadow:inset 0 0 0 1px var(--line)}
+.pick-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.pick-foot .fmt{font-size:15px;color:var(--muted)}
+.pick-foot .fmt b{display:block;color:var(--ink);font-weight:600;font-size:16px}
+.pick-card.swap{animation:fade .35s ease}
+@keyframes fade{from{opacity:.2;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* направления */
+.dirs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dir{display:flex;flex-direction:column;gap:10px;padding:26px;border-radius:var(--r);background:var(--bg);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.dir.main{grid-column:span 2;grid-row:span 2;background:linear-gradient(180deg,rgba(3,67,67,.35) 0%,rgba(3,67,67,.92) 62%),url(img/praktikum-2.webp) center 35%/cover;color:var(--on-deep);border-color:var(--deep);justify-content:flex-end;min-height:320px;position:relative;overflow:hidden}
+.dir.ask{grid-column:span 2;background:var(--bg-alt);flex-direction:row;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.dir.ask .btn{flex:none}
+.dir.main h3{font-size:32px}
+.dir.main p{color:var(--on-deep-muted);max-width:440px}
+.dir.main .arch{position:absolute;right:28px;top:28px;width:120px;height:80px;color:var(--accent)}
+.dir .n{font:500 14px/1 var(--f-head);color:var(--muted)}
+.dir.main .n{color:var(--accent)}
+.dir p{color:var(--muted);font-size:15px}
+.dir .more{margin-top:auto;font-size:15px;font-weight:500;color:var(--deep)}
+.dir.main .more{color:var(--accent)}
+a.dir:hover{border-color:var(--deep)}
+
+/* преимущества */
+.ben{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.ben div{padding:28px 28px 28px 0;border-bottom:1px solid var(--line)}
+.ben div:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--line)}
+.ben b{display:block;font:500 21px/1.2 var(--f-head);margin-bottom:8px}
+.ben span{color:var(--muted);font-size:16px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img{border-radius:20px;width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* программа */
+.prog{columns:2;column-gap:48px;margin:0;padding:0;list-style:none;counter-reset:p}
+.prog li{break-inside:avoid;display:flex;gap:16px;padding:16px 0;border-bottom:1px solid rgba(238,233,223,.16);counter-increment:p}
+.prog li::before{content:counter(p,decimal-leading-zero);font:500 15px/1.6 var(--f-head);color:var(--accent);flex:none;width:28px}
+.note{font-size:14px;color:var(--muted);margin-top:24px}
+.dark .note{color:var(--on-deep-muted)}
+
+/* эксперт */
+.expert{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.expert img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:70% 30%;border-radius:20px}
+.expert h2{margin-bottom:8px}
+.expert .role{color:var(--muted);font-size:18px}
+.expert-list{margin:28px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.expert-list li{padding-left:22px;position:relative}
+.expert-list li::before{content:"";position:absolute;left:0;top:11px;width:10px;height:2px;background:var(--deep)}
+.quote{margin-top:28px;padding:22px 24px;border-left:3px solid var(--accent);background:var(--bg-alt);border-radius:0 12px 12px 0}
+.quote p{font-size:17px}
+.quote small{display:block;margin-top:8px;color:var(--muted);font-size:14px}
+.cities{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.cities li{padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-size:14px}
+.cities li b{font-weight:600}
+
+/* карусель */
+.cf{position:relative;margin-top:8px;--cf-card:clamp(148px,22vw,260px)}
+.cf-frame{overflow:hidden;padding:40px 0;cursor:grab;touch-action:pan-y;outline:none}
+.cf-frame:active{cursor:grabbing}
+.cf-frame:focus-visible{box-shadow:inset 0 0 0 2px var(--accent)}
+.cf-track{position:relative;height:var(--cf-card);transform-style:preserve-3d;user-select:none;-webkit-user-select:none}
+.cf-card{position:absolute;left:50%;top:0;width:var(--cf-card);aspect-ratio:1;border-radius:16px;overflow:hidden;background:var(--line);box-shadow:0 18px 40px -16px rgba(0,0,0,.45);will-change:transform}
+.cf-card img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.cf-arrow{position:absolute;top:50%;z-index:200;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(244,240,232,.85);color:var(--ink);display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px)}
+.cf-arrow svg{width:20px;height:20px}
+.cf-prev{left:8px}.cf-next{right:8px}
+.cf-cap{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 20px;min-height:220px}
+.cf-cap .sub{font-size:15px;color:var(--muted);margin:0}
+.cf-cap h3{font-size:clamp(24px,3vw,32px);line-height:1.15;margin:10px 0 0}
+.cf-cap h3 a{color:inherit;text-decoration:none}
+.cf-cap h3 a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:6px}
+.cf-cap dl{width:100%;max-width:320px;margin:24px 0 0;font-size:15px}
+.cf-cap dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.cf-cap dt{color:var(--muted)}
+.cf-cap dd{margin:0;font-weight:600}
+.cf-cap.swap .sub,.cf-cap.swap h3{animation:cf-fade .35s ease}
+@keyframes cf-fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.cf-dots{display:flex;justify-content:center;gap:8px;margin-top:6px}
+.cf-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:var(--ink);opacity:.25;cursor:pointer}
+.cf-dots button[aria-current="true"]{opacity:1}
+.cf-dots button::after{content:"";display:block;margin:-10px}
+
+/* для организаций */
+.org{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.org img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 80%;border-radius:20px}
+.steps{margin:28px 0 32px;padding:0;list-style:none;display:grid;gap:14px;counter-reset:s}
+.steps li{display:flex;gap:16px;counter-increment:s}
+.steps li::before{content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font:500 15px/1 var(--f-head);background:var(--deep);color:var(--on-deep)}
+
+/* контакты */
+.contacts{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.c-list{display:grid;gap:0;margin:0;padding:0;list-style:none;border-top:1px solid rgba(238,233,223,.16)}
+.c-list li{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid rgba(238,233,223,.16)}
+.c-list span{color:var(--on-deep-muted)}
+.c-list a{text-decoration:none;font-weight:500}
+.c-list a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.form{background:var(--deep-2);border-radius:20px;padding:32px;display:grid;gap:14px}
+.form label{display:grid;gap:6px;font-size:14px;color:var(--on-deep-muted)}
+.form input,.form select,.form textarea{font:inherit;font-size:16px;color:var(--on-deep);background:transparent;border:1px solid rgba(238,233,223,.3);border-radius:10px;padding:12px 14px}
+.form select option{color:#16302E}
+.form textarea{min-height:90px;resize:vertical}
+.form .btn{justify-content:center;border:0;cursor:pointer}
+
+.foot{background:var(--deep-2);color:var(--on-deep-muted);padding:40px 0;font-size:14px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.foot a{color:var(--on-deep)}
+.foot .soc{display:flex;gap:18px}
+
+/* страница-переход в мульти */
+.next{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.next a{display:flex;justify-content:space-between;align-items:center;padding:28px;border-radius:var(--r);border:1px solid var(--line);text-decoration:none;color:var(--ink);font:500 22px/1.2 var(--f-head)}
+.next a:hover{border-color:var(--deep)}
+.next a span{color:var(--deep);font-size:26px}
+.topics{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.topic{padding:28px;border-radius:var(--r);background:var(--bg);border:1px solid var(--line)}
+.topic h3{margin-bottom:10px}
+.topic p{color:var(--muted);font-size:16px}
+.topic .btn{margin-top:20px;min-height:46px;font-size:15px}
+
+@media (min-width:641px){.topics>:last-child:nth-child(odd){grid-column:span 2}}
+@media (max-width:980px){
+  .nav,.top .btn.desk{display:none}
+  .menu{display:block}
+  .hero .wrap,.split,.expert,.org,.contacts,.pick{grid-template-columns:1fr}
+  .hero-photo{max-width:520px}
+  .dirs{grid-template-columns:1fr 1fr}
+  .ben{grid-template-columns:1fr 1fr}
+  .ben div,.ben div:not(:nth-child(3n+1)){padding:24px 20px 24px 0;border-left:0}
+  .ben div:nth-child(2n){padding-left:20px;border-left:1px solid var(--line)}
+  .chips{flex-direction:row;flex-wrap:wrap}
+  .chip{width:auto}
+  .chip::after{display:none}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .sec{padding:72px 0}
+  .hero{padding:36px 0 64px}
+  .hero .wrap{gap:36px}
+  .hero-photo img{aspect-ratio:4/3}
+  .hero-photo .arch{display:none}
+  .brand-txt small{display:none}
+  .dirs,.ben,.topics,.next{grid-template-columns:1fr}
+  .dir.main{grid-column:auto;grid-row:auto;min-height:260px}
+  .dir.ask{grid-column:auto}
+  .ben div,.ben div:nth-child(2n){padding:20px 0;border-left:0}
+  .prog{columns:1}
+  .pick-card{padding:24px}
+  .pick-card h3{font-size:25px}
+  .chip{padding:13px 16px;font-size:15px}
+  .cf{--cf-card:56vw}
+  .form{padding:22px}
+  .c-list li{flex-direction:column;gap:2px}
+  .hero-cta .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="#" aria-label="ORKEN, на главную"><svg class="logo-mark " viewBox="0 0 64 42" aria-hidden="true"><path d="M7 31a25 25 0 0 1 50 0" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M15 31c8 0 14 3 17 10 3-7 9-10 17-10" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M21 31c5 0 9 2 11 6 2-4 6-6 11-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M32 13l3.6 5-3.6 5-3.6-5z" fill="currentColor"/></svg><span class="brand-txt"><b>ORKEN</b><small>центр профессионального обучения</small></span></a>
+<nav class="nav" aria-label="Разделы"><a href="#napravleniya">Направления</a><a href="#goszakupki">Госзакупки</a><a href="#ekspert">Эксперт</a><a href="#organizaciyam">Организациям</a><a href="#kontakty">Контакты</a></nav>
+<a class="btn desk" href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20ORKEN." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
+<details class="menu"><summary aria-label="Меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Разделы"><a href="#napravleniya">Направления</a><a href="#goszakupki">Госзакупки</a><a href="#ekspert">Эксперт</a><a href="#organizaciyam">Организациям</a><a href="#kontakty">Контакты</a><a href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20ORKEN." target="_blank" rel="noopener">Написать в WhatsApp</a></nav></details>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div>
+<p class="eyebrow">Астана · семинары по всему Казахстану</p>
+<h1>Госзакупки, кадры и бухгалтерия: <em>учим на практике</em></h1>
+<p class="lead">Центр профессионального обучения «ORKEN». Обучение госзакупкам с нуля, практикум на портале goszakup.gov.kz, курсы повышения квалификации и корпоративные семинары.</p>
+<div class="hero-cta"><a class="btn " href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20ORKEN." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Записаться в WhatsApp</span></a><a class="btn ghost" href="#napravleniya">Направления</a></div>
+<ul class="hero-facts"><li>Индивидуально и в группе</li><li>Онлайн-консультации</li><li>Сертификат после обучения</li></ul>
+</div>
+<figure class="hero-photo"><svg class="arch" viewBox="0 0 64 42" aria-hidden="true"><path d="M7 31a25 25 0 0 1 50 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15 31c8 0 14 3 17 10 3-7 9-10 17-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M32 13l3.6 5-3.6 5-3.6-5z" fill="currentColor"/></svg><img src="img/praktikum-1.webp" alt="Практикум: участница работает за ноутбуком, преподаватель помогает" width="1400" height="1867" fetchpriority="high"><figcaption>Практикум по госзакупкам в Астане, август 2026</figcaption></figure>
+</div></section>
+<section class="sec" id="foto"><div class="wrap">
+<div class="head"><p class="eyebrow">Как проходят занятия</p><h2>Семинары и практикум</h2><p class="lead">Фото с занятий в Астане и в регионах. Листайте или перетаскивайте.</p></div>
+<div class="cf" role="region" aria-roledescription="карусель" aria-label="Фото с семинаров">
+<div class="cf-frame" tabindex="0"><div class="cf-track"></div></div>
+<button class="cf-arrow cf-prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
+<button class="cf-arrow cf-next" type="button" aria-label="Следующее фото"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
+</div>
+<div class="cf-cap" aria-live="polite"><p class="sub"></p><h3><a href="#" target="_blank" rel="noopener"></a></h3><dl></dl></div>
+<div class="cf-dots"></div>
+</div></section>
+<section class="sec alt" id="kto"><div class="wrap">
+<div class="head"><p class="eyebrow">Подбор обучения</p><h2>Кто вы в закупках?</h2><p class="lead">Выберите вариант: покажем, что разбираем на обучении, и подготовим сообщение в WhatsApp.</p></div>
+<div class="pick" data-pick>
+<div class="chips" role="group" aria-label="Кто вы в закупках"><button class="chip" type="button" data-role="nol" aria-pressed="true">Начинаю с нуля</button><button class="chip" type="button" data-role="zakazchik" aria-pressed="false">Я заказчик</button><button class="chip" type="button" data-role="postavshchik" aria-pressed="false">Я поставщик</button><button class="chip" type="button" data-role="organizator" aria-pressed="false">Я организатор</button><button class="chip" type="button" data-role="org" aria-pressed="false">Обучаем сотрудников</button></div>
+<div class="pick-card" aria-live="polite"></div>
+</div>
+</div></section>
+<section class="sec" id="napravleniya"><div class="wrap">
+<div class="head"><p class="eyebrow">Направления</p><h2>Чему учим</h2><p class="lead">Главное направление центра: государственные закупки. По остальным курсам программу и ближайшие даты подскажем в WhatsApp.</p></div>
+<div class="dirs"><a class="dir main" href="#goszakupki"><svg class="arch" viewBox="0 0 64 42" aria-hidden="true"><path d="M7 31a25 25 0 0 1 50 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15 31c8 0 14 3 17 10 3-7 9-10 17-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M32 13l3.6 5-3.6 5-3.6-5z" fill="currentColor"/></svg><span class="n">01</span><h3>Государственные закупки</h3><p>Обучение с нуля, практикум на портале goszakup.gov.kz, повышение квалификации и консультации.</p><span class="more">Подробнее о курсах →</span></a><a class="dir" href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%D1%8B%20%D0%B8%20%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D0%B8.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" rel="noopener"><span class="n">02</span><h3>Семинары и тренинги</h3><p>Открытые семинары и корпоративные тренинги для сотрудников одной организации.</p><span class="more">Спросить в WhatsApp →</span></a><a class="dir" href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%D0%A2%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" rel="noopener"><span class="n">03</span><h3>Трудовое законодательство</h3><p>Программу и формат подскажем в WhatsApp.</p><span class="more">Спросить в WhatsApp →</span></a><a class="dir" href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%D0%9A%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%B4%D0%B5%D0%BB%D0%BE%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" rel="noopener"><span class="n">04</span><h3>Кадровое делопроизводство</h3><p>Программу и формат подскажем в WhatsApp.</p><span class="more">Спросить в WhatsApp →</span></a><a class="dir" href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%D0%9A%D1%83%D1%80%D1%81%D1%8B%20%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B1%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80%D0%B0.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" rel="noopener"><span class="n">05</span><h3>Курсы профессионального бухгалтера</h3><p>Программу и формат подскажем в WhatsApp.</p><span class="more">Спросить в WhatsApp →</span></a><a class="dir" href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%D0%9A%D1%83%D1%80%D1%81%D1%8B%20%D0%BF%D0%BE%D0%B2%D1%8B%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BA%D0%B2%D0%B0%D0%BB%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" rel="noopener"><span class="n">06</span><h3>Курсы повышения квалификации</h3><p>В том числе по госзакупкам, с сертификатом после обучения.</p><span class="more">Спросить в WhatsApp →</span></a><a class="dir" href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%3A%20%D0%9E%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B7%D0%B0%20%D1%80%D1%83%D0%B1%D0%B5%D0%B6%D0%BE%D0%BC.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5." target="_blank" rel="noopener"><span class="n">07</span><h3>Обучение за рубежом</h3><p>Подробности подскажем в WhatsApp.</p><span class="more">Спросить в WhatsApp →</span></a><div class="dir ask"><div><h3>Не нашли свою тему?</h3><p>Напишите, чему нужно научиться сотрудникам. Подскажем, есть ли такой курс или семинар.</p></div><a class="btn " href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%2C%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%BB%D0%B8%20%D1%83%20%D0%B2%D0%B0%D1%81%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%BE%20%D1%82%D0%B5%D0%BC%D0%B5%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Спросить</span></a></div></div>
+</div></section>
+<section class="sec alt" id="goszakupki"><div class="wrap">
+<div class="split" style="margin-bottom:64px">
+<div><p class="eyebrow">Госзакупки</p><h2>Что даёт обучение</h2><p class="lead">Учим работать с госзакупками так, как это происходит на практике: на портале, на реальных кейсах, с разбором ошибок.</p><div class="hero-cta"><a class="btn " href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%BE%20%D0%B3%D0%BE%D1%81%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%D0%BC.%20%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B1%D0%BB%D0%B8%D0%B6%D0%B0%D0%B9%D1%88%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Узнать ближайшую группу</span></a></div></div>
+<img src="img/praktikum-3.webp" alt="Участники практикума за ноутбуками, на экране слайд" width="1100" height="1467" loading="lazy">
+</div>
+<div class="ben"><div><b>Актуальный закон</b><span>Разбираем изменения законодательства РК о госзакупках.</span></div><div><b>Практика</b><span>Работа с реальными кейсами, разбор ситуаций и типичных ошибок.</span></div><div><b>Пошагово</b><span>Алгоритмы проведения закупок, которые можно сразу применить на работе.</span></div><div><b>Ваши вопросы</b><span>Отвечаем на вопросы по вашей рабочей ситуации.</span></div><div><b>Меньше рисков</b><span>Помогаем избежать нарушений и административной ответственности.</span></div><div><b>Сертификат</b><span>После обучения выдаём сертификат.</span></div></div>
+</div></section>
+<section class="sec dark" id="programma"><div class="wrap">
+<div class="head"><p class="eyebrow">Пример программы</p><h2>Семинар по Закону «О государственных закупках»</h2><p class="lead">Закон принят 1 июля 2024 года и действует с 1 января 2025 года. Вот темы, которые разбирали на семинаре.</p></div>
+<ol class="prog"><li>Институт общественного мнения</li><li>Упрощение и сроки конкурса</li><li>Закуп из одного источника путём прямого заключения договора: основания и лимиты</li><li>Ограничения участия в государственных закупках</li><li>Изменения в объёме работ, передаваемых в субподряд</li><li>Рейтинг потенциальных поставщиков</li><li>Строительство «под ключ»</li><li>Новый реестр потенциальных поставщиков</li><li>EPC-контракты и офтейк-контракты</li><li>Обновлённый механизм обжалования</li><li>Единая платформа закупок</li></ol>
+<p class="note">Программу под вашу задачу подберём отдельно. Напишите, что нужно разобрать.</p>
+<div class="hero-cta"><a class="btn " href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%20%D0%BF%D0%BE%20%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D1%83%20%D0%BE%20%D0%B3%D0%BE%D1%81%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%D1%85.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D0%B4%D0%B0%D1%82%D1%8B." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Спросить даты семинара</span></a></div>
+</div></section>
+<section class="sec" id="ekspert"><div class="wrap expert">
+<img src="img/ekspert.webp" alt="Жанболат Ахметов ведёт семинар у экрана" width="360" height="640" loading="lazy">
+<div>
+<p class="eyebrow">Кто ведёт</p>
+<h2>Жанболат Ахметов</h2>
+<p class="role">Эксперт и консультант по государственным закупкам</p>
+<ul class="expert-list">
+<li>Ведёт семинары и практикум на портале goszakup.gov.kz</li>
+<li>Консультирует заказчиков, организаторов и поставщиков</li>
+<li>Учит с нуля и проводит курсы повышения квалификации</li>
+</ul>
+<ul class="cities" aria-label="Где проходили семинары"><li><b>Астана</b></li><li><b>Павлодар</b></li><li><b>Усть-Каменогорск</b></li><li><b>Актау</b></li><li><b>Боровое</b></li></ul>
+<div class="quote"><p>Участники пишут, что Жанболат понятно объясняет и разбирает важные темы на практике.</p><small>Из комментариев участников семинара в Актау, 2023</small></div>
+
+</div>
+</div></section>
+<section class="sec alt" id="organizaciyam"><div class="wrap org">
+<div>
+<p class="eyebrow">Для организаций</p>
+<h2>Семинар для ваших сотрудников</h2>
+<p class="lead">Открытые семинары для всех и корпоративные для сотрудников одной организации. Проводили в Астане, Павлодаре, Усть-Каменогорске, Актау и Боровом.</p>
+<ol class="steps">
+<li>Вы пишете тему и сколько будет сотрудников</li>
+<li>Согласуем программу, дату и место</li>
+<li>Проводим семинар с разбором ваших ситуаций</li>
+<li>Участники получают сертификаты</li>
+</ol>
+<div class="hero-cta"><a class="btn " href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%82%D0%B8%D0%BC%20%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2.%20%D0%A2%D0%B5%D0%BC%D0%B0%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Обсудить семинар</span></a></div>
+</div>
+<img src="img/astana.webp" alt="Участники семинара с сертификатами в Астане" width="512" height="640" loading="lazy">
+</div></section>
+<section class="sec dark" id="kontakty"><div class="wrap contacts">
+<div>
+<p class="eyebrow">Контакты</p>
+<h2>Запишитесь или задайте вопрос</h2>
+<p class="lead">Быстрее всего ответим в WhatsApp. Даты ближайших групп и стоимость подскажем там же.</p>
+<ul class="c-list" style="margin-top:32px">
+<li><span>WhatsApp</span><a href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20ORKEN." target="_blank" rel="noopener">+7 705 234 14 25</a></li>
+<li><span>Телефон</span><a href="tel:+77754832500">+7 775 483 25 00</a></li>
+<li><span>Почта</span><a href="mailto:centrorken@mail.ru">centrorken@mail.ru</a></li>
+<li><span>Город</span><b>Астана, семинары по Казахстану</b></li>
+</ul>
+</div>
+<div class="form"><p style="font:500 24px/1.2 var(--f-head);color:var(--on-deep)">Напишите, чему хотите научиться</p><p style="color:var(--on-deep-muted)">Подберём курс или семинар и подскажем ближайшую дату.</p><a class="btn " href="https://wa.me/77052341425?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20ORKEN." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Написать в WhatsApp</span></a></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div>Центр профессионального обучения «ORKEN», Астана</div>
+<div class="soc"><a href="https://www.instagram.com/orkencentr/" target="_blank" rel="noopener">Instagram центра</a><a href="https://www.instagram.com/goszakup_expert/" target="_blank" rel="noopener">Instagram эксперта</a><a href="https://www.facebook.com/share/19dcwvdX3b/" target="_blank" rel="noopener">Facebook</a></div>
+</div></footer>
+<script>
+document.querySelectorAll('.menu nav a').forEach(a=>a.addEventListener('click',()=>a.closest('details').removeAttribute('open')));
+</script>
+<script>
+(function(){
+  var H = {title:'Записаться на семинар', href:'https://wa.me/77052341425?text='+encodeURIComponent('Здравствуйте! Хочу записаться на семинар по госзакупкам.')};
+  var SLIDES = [{"src":"img/cf/1.webp","alt":"Участники практикума работают за ноутбуками, преподаватель помогает","sub":"Практикум: каждый работает на портале сам","meta":[["Где","Астана"],["Формат","практикум"],["Когда","август 2026"]]},{"src":"img/cf/2.webp","alt":"Участники за ноутбуками, на экране слайд","sub":"Разбор на экране и за ноутбуком","meta":[["Где","Астана"],["Формат","практикум"],["Когда","август 2026"]]},{"src":"img/cf/3.webp","alt":"Группа участников с сертификатами","sub":"Группа после семинара","meta":[["Где","Астана"],["Формат","семинар"],["Когда","ноябрь 2023"]]},{"src":"img/cf/4.webp","alt":"Семинар в учебном классе","sub":"Семинар по госзакупкам","meta":[["Где","Актау"],["Формат","семинар"],["Когда","июнь 2023"]]},{"src":"img/cf/5.webp","alt":"Жанболат Ахметов у экрана со слайдом о сроках","sub":"Жанболат Ахметов разбирает сроки закупок","meta":[["Тема","госзакупки РК"],["Формат","семинар"],["Когда","февраль 2024"]]},{"src":"img/cf/6.webp","alt":"Семинар за общим столом","sub":"Семинар для заказчиков","meta":[["Где","Усть-Каменогорск"],["Формат","семинар"],["Когда","октябрь 2023"]]},{"src":"img/cf/7.webp","alt":"Лекция в большом зале с проектором","sub":"Обзор изменений в законодательстве","meta":[["Тема","закон на 2024 год"],["Формат","семинар"],["Когда","ноябрь 2023"]]},{"src":"img/cf/8.webp","alt":"Зал для семинара с проектором","sub":"Зал перед семинаром","meta":[["Где","Боровое"],["Формат","выездной семинар"],["Когда","август 2026"]]},{"src":"img/cf/9.webp","alt":"Участники с сертификатами на улице в Астане","sub":"Выпускники с сертификатами","meta":[["Где","Астана"],["Формат","семинар"],["Когда","сентябрь 2024"]]},{"src":"img/cf/10.webp","alt":"Вручение сертификата участнице","sub":"Вручение сертификата","meta":[["Где","Астана"],["Формат","курс"],["Когда","декабрь 2023"]]}];
+  var ROTATE=44, DEPTH=0.6, PERSPECTIVE=3, FALLOFF=0.56, FADE=0.1, GAP=0.05, LOOP=true;
+  var count = SLIDES.length;
+  var root = document.querySelector('.cf'), frame = root.querySelector('.cf-frame'), track = root.querySelector('.cf-track');
+  var cap = document.querySelector('.cf-cap'), sub = cap.querySelector('.sub'), ttl = cap.querySelector('h3 a'), dl = cap.querySelector('dl');
+  var dotsBox = document.querySelector('.cf-dots');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cards = [], dots = [];
+  SLIDES.forEach(function(s, i){
+    var c = document.createElement('div');
+    c.className = 'cf-card'; c.setAttribute('role','group'); c.setAttribute('aria-roledescription','слайд'); c.setAttribute('aria-label', (i+1)+' из '+count);
+    var img = new Image(); img.src = s.src; img.alt = s.alt; img.draggable = false; img.width = 560; img.height = 560;
+    if (i > 2 && i < count-2) img.loading = 'lazy';
+    c.appendChild(img); track.appendChild(c); cards.push(c);
+    var d = document.createElement('button'); d.type = 'button'; d.setAttribute('aria-label','Фото '+(i+1));
+    d.addEventListener('click', function(){ goTo(i); }); dotsBox.appendChild(d); dots.push(d);
+  });
+  var pos = 0, target = 0, width = 0, raf = null, drag = null, selected = -1;
+  function indexAt(p){ return ((Math.round(p) % count) + count) % count; }
+  function paint(){
+    if (!width) return;
+    var pitch = width * (1 + GAP);
+    cards.forEach(function(card, index){
+      var offset = index - pos;
+      if (LOOP){ offset = ((offset % count) + count) % count; if (offset > count/2) offset -= count; }
+      var dist = Math.abs(offset), ramp = Math.pow(dist, FALLOFF);
+      var tilt = Math.min(ROTATE * ramp, 82) * Math.sign(offset);
+      card.style.transform = 'translateX(calc(-50% + ' + (offset*pitch) + 'px)) translateZ(' + (-DEPTH*width*ramp) + 'px) rotateY(' + (-tilt) + 'deg)';
+      var edge = LOOP ? Math.min(1, Math.max(0, count/2 - dist)) : 1;
+      card.style.opacity = String(Math.max(0, 1 - FADE*dist) * edge);
+      card.style.zIndex = String(100 - Math.round(dist));
+    });
+  }
+  function select(i){
+    if (i === selected) return;
+    selected = i; var s = SLIDES[i];
+    sub.textContent = s.sub; ttl.textContent = H.title; ttl.href = H.href;
+    dl.innerHTML = s.meta.map(function(r){ return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>'; }).join('');
+    cap.classList.remove('swap'); void cap.offsetWidth; cap.classList.add('swap');
+    dots.forEach(function(d, k){ d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+  }
+  function settle(t){
+    if (raf !== null) cancelAnimationFrame(raf);
+    target = t; select(indexAt(t));
+    if (reduce){ pos = t; paint(); raf = null; return; }
+    var step = function(){
+      var rem = target - pos;
+      if (Math.abs(rem) < 0.0004){ pos = target; paint(); raf = null; return; }
+      pos += rem * 0.16; paint(); raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+  }
+  function clamp(p){ return LOOP ? p : Math.max(0, Math.min(count-1, p)); }
+  function goTo(i){ settle(clamp(LOOP ? i + Math.round((target - i)/count)*count : i)); }
+  function nudge(by){ settle(clamp(Math.round(target) + by)); }
+  frame.addEventListener('pointerdown', function(e){
+    if (raf !== null){ cancelAnimationFrame(raf); raf = null; }
+    frame.setPointerCapture(e.pointerId); target = pos;
+    drag = {id:e.pointerId, x:e.clientX, pos:pos, v:0, t:performance.now()};
+  });
+  frame.addEventListener('pointermove', function(e){
+    if (!drag || drag.id !== e.pointerId) return;
+    var pitch = width * (1 + GAP); if (!pitch) return;
+    var now = performance.now(), prev = pos;
+    pos = clamp(drag.pos - (e.clientX - drag.x)/pitch);
+    drag.v = ((pos - prev) / Math.max(now - drag.t, 1)) * 1000; drag.t = now;
+    select(indexAt(pos)); paint();
+  });
+  function endDrag(e){
+    if (!drag || drag.id !== e.pointerId) return;
+    var v = drag.v; drag = null;
+    settle(clamp(Math.round(pos + Math.max(-2, Math.min(2, v * 0.18)))));
+  }
+  frame.addEventListener('pointerup', endDrag);
+  frame.addEventListener('pointercancel', endDrag);
+  frame.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowLeft'){ e.preventDefault(); nudge(-1); }
+    else if (e.key === 'ArrowRight'){ e.preventDefault(); nudge(1); }
+  });
+  root.querySelector('.cf-prev').addEventListener('click', function(){ nudge(-1); });
+  root.querySelector('.cf-next').addEventListener('click', function(){ nudge(1); });
+  function measure(){ width = cards[0].offsetWidth; frame.style.perspective = (width * PERSPECTIVE) + 'px'; paint(); }
+  new ResizeObserver(measure).observe(frame);
+  measure(); select(0);
+})();
+</script>
+<script>
+(function(){
+var R=[{"id":"nol","label":"Начинаю с нуля","h":"Обучение госзакупкам с нуля","p":"Для тех, кто ещё не работал с госзакупками и хочет разобраться по шагам.","list":["как устроена система госзакупок РК","работа на портале goszakup.gov.kz: практикум","пошаговые алгоритмы проведения закупок","типичные ошибки и как их не допустить","сертификат о прохождении обучения"],"fmt":"Индивидуально или в группе","msg":"Здравствуйте! Хочу пройти обучение госзакупкам с нуля. Подскажите, когда ближайшая группа и сколько стоит?"},{"id":"zakazchik","label":"Я заказчик","h":"Для заказчиков","p":"Для сотрудников госорганов, школ, больниц и других организаций, которые проводят закупки.","list":["изменения законодательства РК о госзакупках","закуп из одного источника путём прямого заключения договора: основания и лимиты","закуп питания обучающихся, 110 закуп","электронный магазин OMARKET","как снизить риск нарушений и административной ответственности"],"fmt":"Группа, корпоративный семинар или консультация","msg":"Здравствуйте! Я работаю на стороне заказчика. Интересует обучение по госзакупкам."},{"id":"postavshchik","label":"Я поставщик","h":"Для поставщиков","p":"Для предпринимателей и сотрудников компаний, которые хотят участвовать в тендерах.","list":["регистрация и работа на портале goszakup.gov.kz","как участвовать в закупках: практикум","ограничения участия в госзакупках","рейтинг потенциальных поставщиков","электронный магазин OMARKET"],"fmt":"Индивидуально, в группе или онлайн-консультация","msg":"Здравствуйте! Я поставщик, хочу научиться участвовать в госзакупках. Расскажите про обучение."},{"id":"organizator","label":"Я организатор","h":"Для организаторов закупок","p":"Для тех, кто проводит конкурсы и отвечает за процедуру.","list":["сроки конкурса по новым правилам","институт общественного мнения","изменения в объёме работ, передаваемых в субподряд","обновлённый механизм обжалования","Единая платформа закупок"],"fmt":"Группа или корпоративный семинар","msg":"Здравствуйте! Я организатор госзакупок. Интересует повышение квалификации."},{"id":"org","label":"Обучаем сотрудников","h":"Корпоративное обучение","p":"Семинар для сотрудников одной организации. Семинары по госзакупкам уже проводили в Астане, Павлодаре, Усть-Каменогорске, Актау и Боровом.","list":["тему и программу подбираем под ваши задачи","разбор ваших рабочих ситуаций","практические кейсы","сертификат каждому участнику"],"fmt":"В вашей организации или на площадке центра","msg":"Здравствуйте! Хотим заказать корпоративный семинар для сотрудников. Тема: "}];
+var WA='77052341425';
+var box=document.querySelector('[data-pick]'),card=box.querySelector('.pick-card'),chips=box.querySelectorAll('.chip');
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function show(id){var r=R.find(function(x){return x.id===id});
+chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.role===id?'true':'false')});
+card.innerHTML='<h3>'+esc(r.h)+'</h3><p class="p">'+esc(r.p)+'</p><ul>'+r.list.map(function(l){return '<li>'+esc(l)+'</li>'}).join('')+'</ul><div class="pick-foot"><p class="fmt">Формат<b>'+esc(r.fmt)+'</b></p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(r.msg)+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Написать в WhatsApp</span></a></div>';
+card.classList.remove('swap');void card.offsetWidth;card.classList.add('swap');}
+chips.forEach(function(c){c.addEventListener('click',function(){show(c.dataset.role)})});
+show(R[0].id);
+})();
+</script>
+
+</body>
+</html>
